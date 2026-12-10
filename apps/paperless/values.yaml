@@ -134,7 +134,7 @@ paperless-ngx:
     enabled: false
   sidecars:
     exporter:
-      image: ghcr.io/hansmi/prometheus-paperless-exporter:latest
+      image: ghcr.io/hansmi/prometheus-paperless-exporter:latest@sha256:0f47f06a3382ad9fc080fe8a8f66e7a4c41f13cb1c156a6da675c636a86de2f4
       env:
         PAPERLESS_URL: http://localhost:8000
         PAPERLESS_SERVER_TIMEZONE: America/Los_Angeles
