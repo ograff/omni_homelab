@@ -5,7 +5,7 @@ app-template:
         main:
           image:
             repository: ghcr.io/browserless/chromium
-            tag: latest
+            tag: latest@sha256:0ffc4058f63d11263408ecae3909443c5716de979511dc40092c5aa78ce7e2cf
             pullPolicy: Always
           env:
             TZ: America/Los_Angeles
