@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: teslamateagile
-          image: ghcr.io/amyjeanes/teslamateagile:latest
+          image: ghcr.io/amyjeanes/teslamateagile:latest@sha256:5e6b18c1bec197ea2afdcc5feafc876c3eb0040f168e985fd2031c2371abdf1d
           env:
             # Database connection (shared TeslaMate CNPG cluster)
             - name: DATABASE_HOST

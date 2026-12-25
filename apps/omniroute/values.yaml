@@ -6,7 +6,7 @@ app-template:
         main:
           image:
             repository: diegosouzapw/omniroute
-            tag: latest
+            tag: latest@sha256:8ec985a2da33731839d8c19810cc19736aee9907ef3869800e167918c090aded
             pullPolicy: Always
           command:
             - /bin/sh
