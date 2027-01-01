@@ -199,7 +199,7 @@ qbit:
     tag: 5.2.3
   sidecars:
     qbittorrent-exporter:
-      image: martabal/qbittorrent-exporter:latest
+      image: martabal/qbittorrent-exporter:latest@sha256:336a05e718f201c8037fa3d30e6fb8d29dbe3022ec91762310c8dbb02e5ddaaf
       ports:
         - name: metrics
           containerPort: 8000
